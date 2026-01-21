@@ -1,4 +1,4 @@
-import { Component, HostListener } from '@angular/core';
+import { Component, ElementRef, HostListener, ViewChild } from '@angular/core';
 import { Product } from "../product/product";
 
 interface SortOption {
@@ -14,6 +14,7 @@ interface SortOption {
   styleUrl: './products.css',
 })
 export class Products {
+  @ViewChild('trigger') trigger!: ElementRef<HTMLElement>;
   isDropdownOpen = false;
   selectedSort = 'Popularity';
 
@@ -40,5 +41,20 @@ export class Products {
   selectSort(option: SortOption) {
     this.selectedSort = option.label;
     this.isDropdownOpen = false;
+    this.trigger?.nativeElement.focus();
+  }
+
+  onTriggerKeydown(event: KeyboardEvent) {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      this.toggleDropdown();
+    }
+  }
+
+  onOptionKeydown(event: KeyboardEvent, option: SortOption) {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      this.selectSort(option);
+    }
   }
 }

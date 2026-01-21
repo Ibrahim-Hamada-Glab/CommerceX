@@ -1,15 +1,27 @@
 <header class="products-header">
     <h1 class="products-title">All Products<span>(156 results)</span></h1>
-    <div class="sort-dropdown" (click)="toggleDropdown()">
+    <div
+        #trigger
+        class="sort-dropdown"
+        (click)="toggleDropdown()"
+        (keydown)="onTriggerKeydown($event)"
+        tabindex="0"
+        role="button"
+        aria-haspopup="listbox"
+        [attr.aria-expanded]="isDropdownOpen">
         <span class="sort-label">Sort by:</span>
         <span class="sort-selected">{{ selectedSort }}</span>
-        <i class="fa-solid fa-chevron-down" [class.rotate]="isDropdownOpen"></i>
+        <i class="fa-solid fa-chevron-down" [class.rotate]="isDropdownOpen" aria-hidden="true"></i>
         @if (isDropdownOpen) {
-            <ul class="sort-menu">
+            <ul class="sort-menu" role="listbox">
                 @for (option of sortOptions; track option.value) {
                     <li
                         [class.active]="option.label === selectedSort"
-                        (click)="selectSort(option); $event.stopPropagation()">
+                        (click)="selectSort(option); $event.stopPropagation()"
+                        (keydown)="onOptionKeydown($event, option)"
+                        role="option"
+                        [attr.aria-selected]="option.label === selectedSort"
+                        tabindex="0">
                         {{ option.label }}
                     </li>
                 }
