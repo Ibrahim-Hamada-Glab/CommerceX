@@ -16,6 +16,7 @@ interface SortOption {
 export class Products {
   isDropdownOpen = false;
   selectedSort = 'Popularity';
+  focusedOptionIndex = -1;
 
   sortOptions: SortOption[] = [
     { value: 'popularity', label: 'Popularity' },
@@ -28,17 +29,56 @@ export class Products {
   @HostListener('document:click', ['$event'])
   onDocumentClick(event: Event) {
     const target = event.target as HTMLElement;
-    if (!target.closest('.sort-dropdown')) {
+    if (!target.closest('.sort-dropdown-container')) {
       this.isDropdownOpen = false;
     }
   }
 
   toggleDropdown() {
     this.isDropdownOpen = !this.isDropdownOpen;
+    if (this.isDropdownOpen) {
+      this.focusedOptionIndex = this.sortOptions.findIndex(o => o.label === this.selectedSort);
+    }
   }
 
   selectSort(option: SortOption) {
     this.selectedSort = option.label;
     this.isDropdownOpen = false;
+    this.focusedOptionIndex = -1;
+  }
+
+  onKeydown(event: KeyboardEvent) {
+    if (!this.isDropdownOpen) {
+      if (event.key === 'Enter' || event.key === ' ' || event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+        event.preventDefault();
+        this.toggleDropdown();
+      }
+      return;
+    }
+
+    switch (event.key) {
+      case 'Escape':
+        event.preventDefault();
+        this.isDropdownOpen = false;
+        break;
+      case 'ArrowDown':
+        event.preventDefault();
+        this.focusedOptionIndex = (this.focusedOptionIndex + 1) % this.sortOptions.length;
+        break;
+      case 'ArrowUp':
+        event.preventDefault();
+        this.focusedOptionIndex = (this.focusedOptionIndex - 1 + this.sortOptions.length) % this.sortOptions.length;
+        break;
+      case 'Enter':
+      case ' ':
+        event.preventDefault();
+        if (this.focusedOptionIndex >= 0) {
+          this.selectSort(this.sortOptions[this.focusedOptionIndex]);
+        }
+        break;
+      case 'Tab':
+        this.isDropdownOpen = false;
+        break;
+    }
   }
 }
