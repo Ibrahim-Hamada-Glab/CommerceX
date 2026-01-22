@@ -25,22 +25,32 @@
     font-size: 14px;
 }
 
-.sort-dropdown {
+.sort-dropdown-container {
     position: relative;
+}
+
+.sort-dropdown {
     display: flex;
     align-items: center;
     gap: 8px;
     background: var(--gray-light);
     padding: 10px 16px;
+    border: none;
+    font-family: inherit;
     border-radius: 6px;
     font-size: 14px;
     cursor: pointer;
     user-select: none;
-    transition: background 0.2s ease;
+    transition: background 0.2s ease, outline 0.1s ease;
 }
 
 .sort-dropdown:hover {
     background: var(--gray-medium);
+}
+
+.sort-dropdown:focus-visible {
+    outline: 2px solid var(--primary-color, #007bff);
+    outline-offset: 2px;
 }
 
 .sort-label {
@@ -89,10 +99,15 @@
     background: var(--gray-light);
 }
 
-.sort-menu li.active {
+.sort-menu li.active,
+.sort-menu li.focused {
     color: var(--primary-color);
     font-weight: 500;
     background: rgba(0, 123, 255, 0.08);
+}
+
+.sort-menu li.focused {
+    background: rgba(0, 123, 255, 0.12);
 }
 
 .products-grid {
