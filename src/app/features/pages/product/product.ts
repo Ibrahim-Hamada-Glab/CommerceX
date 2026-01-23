@@ -1,19 +1,11 @@
 import { Component } from '@angular/core';
-import { Router, RouterOutlet } from '@angular/router';
+import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-product',
-  imports: [RouterOutlet],
+  imports: [RouterLink],
   standalone: true,
   templateUrl: './product.html',
   styleUrl: './product.css',
 })
-export class Product {
-  constructor(private RouterOutlet: Router ) {
-    
-  }
-
-  openProductDetails(){
-    this.RouterOutlet.navigate(['/product', 1]);
-  }
-}
+export class Product {}
