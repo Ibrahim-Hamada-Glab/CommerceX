@@ -20,4 +20,20 @@ describe('Products', () => {
   it('should create', () => {
     expect(component).toBeTruthy();
   });
+
+  it('should toggle dropdown state', () => {
+    expect(component.isDropdownOpen).toBeFalse();
+    component.toggleDropdown();
+    expect(component.isDropdownOpen).toBeTrue();
+    component.toggleDropdown();
+    expect(component.isDropdownOpen).toBeFalse();
+  });
+
+  it('should toggle dropdown on trigger keydown', () => {
+    const event = new KeyboardEvent('keydown', { code: 'Space' });
+    spyOn(event, 'preventDefault');
+    component.onTriggerKeydown(event);
+    expect(event.preventDefault).toHaveBeenCalled();
+    expect(component.isDropdownOpen).toBeTrue();
+  });
 });
