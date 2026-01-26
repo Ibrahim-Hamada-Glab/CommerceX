@@ -1,0 +1,3 @@
+## 2026-01-26 - Custom Dropdown Accessibility
+**Learning:** Custom dropdowns built with `div`s and `ul`s are invisible to screen readers and keyboard users unless explicitly managed. Adding `role="listbox"`, `role="option"`, `tabindex="0"`, and `aria-expanded` is essential, but proper keyboard handling (Enter/Space) is what makes them truly usable.
+**Action:** When unable to use native `<select>` or library components like `MatSelect`, always wrap custom dropdown logic in semantic structure (or valid ARIA equivalent) and ensure keyboard events (`keydown.enter`, `keydown.space`) mirror click behavior.

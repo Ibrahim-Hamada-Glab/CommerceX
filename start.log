@@ -1,0 +1,234 @@
+
+> commerce-x@0.0.0 start /app
+> ng serve
+
+❯ Building...
+✔ Building...
+Application bundle generation failed. [7.622 seconds] - 2026-01-26T17:02:21.622Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: Products is not used within the template of App[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.ts:9:34:
+[37m      9 │   imports: [RouterOutlet, Header, [32mProducts[37m, FilterSidePanel],
+        ╵                                   [32m~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: FilterSidePanel is not used within the template of App[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.ts:9:44:
+[37m      9 │   imports: [RouterOutlet, Header, Products, [32mFilterSidePanel[37m],
+        ╵                                             [32m~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: RouterLink is not used within the template of AdminCustomers[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/pages/admin/customers/admin-customers.ts:10:12:
+[37m      10 │   imports: [[32mRouterLink[37m, CommonModule, FormsModule, AdminSidebar],
+         ╵             [32m~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: RouterLink is not used within the template of AdminOrders[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/pages/admin/orders/admin-orders.ts:10:12:
+[37m      10 │   imports: [[32mRouterLink[37m, CommonModule, FormsModule, AdminSidebar],
+         ╵             [32m~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: RouterLink is not used within the template of AdminProducts[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/pages/admin/products/admin-products.ts:10:12:
+[37m      10 │   imports: [[32mRouterLink[37m, CommonModule, FormsModule, AdminSidebar],
+         ╵             [32m~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: All imports are unused[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/pages/product/product.ts:6:2:
+[37m      6 │   [32mimports[37m: [RouterOutlet],
+        ╵   [32m~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2345: Argument of type 'Event' is not assignable to parameter of type 'KeyboardEvent'.
+  Type 'Event' is missing the following properties from type 'KeyboardEvent': altKey, charCode, code, ctrlKey, and 17 more.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/pages/products/products.html:8:42:
+[37m      8 │         (keydown.space)="onTriggerKeydown([32m$event[37m)"
+        ╵                                           [32m~~~~~~[0m
+
+  Error occurs in the template of component Products.
+
+    src/app/features/pages/products/products.ts:13:15:
+[37m      13 │   templateUrl: [32m'./products.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2345: Argument of type 'Event' is not assignable to parameter of type 'KeyboardEvent'.
+  Type 'Event' is missing the following properties from type 'KeyboardEvent': altKey, charCode, code, ctrlKey, and 17 more.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/pages/products/products.html:24:57:
+[37m      24 │ ...                 (keydown.space)="onOptionKeydown([32m$event[37m, option)"
+         ╵                                                      [32m~~~~~~[0m
+
+  Error occurs in the template of component Products.
+
+    src/app/features/pages/products/products.ts:13:15:
+[37m      13 │   templateUrl: [32m'./products.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~[0m
+
+
+Watch mode enabled. Watching for file changes...
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 612.68 kB |
+styles.css          | styles        | 406.97 kB |
+polyfills.js        | polyfills     |  95 bytes |
+
+                    | Initial total |   1.02 MB
+
+Application bundle generation complete. [1.592 seconds] - 2026-01-26T17:02:48.707Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: Products is not used within the template of App[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.ts:9:34:
+[37m      9 │   imports: [RouterOutlet, Header, [32mProducts[37m, FilterSidePanel],
+        ╵                                   [32m~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: FilterSidePanel is not used within the template of App[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.ts:9:44:
+[37m      9 │   imports: [RouterOutlet, Header, Products, [32mFilterSidePanel[37m],
+        ╵                                             [32m~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: RouterLink is not used within the template of AdminCustomers[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/pages/admin/customers/admin-customers.ts:10:12:
+[37m      10 │   imports: [[32mRouterLink[37m, CommonModule, FormsModule, AdminSidebar],
+         ╵             [32m~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: RouterLink is not used within the template of AdminOrders[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/pages/admin/orders/admin-orders.ts:10:12:
+[37m      10 │   imports: [[32mRouterLink[37m, CommonModule, FormsModule, AdminSidebar],
+         ╵             [32m~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: RouterLink is not used within the template of AdminProducts[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/pages/admin/products/admin-products.ts:10:12:
+[37m      10 │   imports: [[32mRouterLink[37m, CommonModule, FormsModule, AdminSidebar],
+         ╵             [32m~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: All imports are unused[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/pages/product/product.ts:6:2:
+[37m      6 │   [32mimports[37m: [RouterOutlet],
+        ╵   [32m~~~~~~~[0m
+
+
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  ➜  Local:   http://localhost:4200/
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 612.71 kB |
+
+Application bundle generation complete. [0.362 seconds] - 2026-01-26T17:04:18.863Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: Products is not used within the template of App[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.ts:9:34:
+[37m      9 │   imports: [RouterOutlet, Header, [32mProducts[37m, FilterSidePanel],
+        ╵                                   [32m~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: FilterSidePanel is not used within the template of App[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.ts:9:44:
+[37m      9 │   imports: [RouterOutlet, Header, Products, [32mFilterSidePanel[37m],
+        ╵                                             [32m~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: RouterLink is not used within the template of AdminCustomers[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/pages/admin/customers/admin-customers.ts:10:12:
+[37m      10 │   imports: [[32mRouterLink[37m, CommonModule, FormsModule, AdminSidebar],
+         ╵             [32m~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: RouterLink is not used within the template of AdminOrders[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/pages/admin/orders/admin-orders.ts:10:12:
+[37m      10 │   imports: [[32mRouterLink[37m, CommonModule, FormsModule, AdminSidebar],
+         ╵             [32m~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: RouterLink is not used within the template of AdminProducts[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/pages/admin/products/admin-products.ts:10:12:
+[37m      10 │   imports: [[32mRouterLink[37m, CommonModule, FormsModule, AdminSidebar],
+         ╵             [32m~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: All imports are unused[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/pages/product/product.ts:6:2:
+[37m      6 │   [32mimports[37m: [RouterOutlet],
+        ╵   [32m~~~~~~~[0m
+
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 612.77 kB |
+
+Application bundle generation complete. [0.313 seconds] - 2026-01-26T17:04:25.282Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: Products is not used within the template of App[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.ts:9:34:
+[37m      9 │   imports: [RouterOutlet, Header, [32mProducts[37m, FilterSidePanel],
+        ╵                                   [32m~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: FilterSidePanel is not used within the template of App[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.ts:9:44:
+[37m      9 │   imports: [RouterOutlet, Header, Products, [32mFilterSidePanel[37m],
+        ╵                                             [32m~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: RouterLink is not used within the template of AdminCustomers[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/pages/admin/customers/admin-customers.ts:10:12:
+[37m      10 │   imports: [[32mRouterLink[37m, CommonModule, FormsModule, AdminSidebar],
+         ╵             [32m~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: RouterLink is not used within the template of AdminOrders[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/pages/admin/orders/admin-orders.ts:10:12:
+[37m      10 │   imports: [[32mRouterLink[37m, CommonModule, FormsModule, AdminSidebar],
+         ╵             [32m~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: RouterLink is not used within the template of AdminProducts[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/pages/admin/products/admin-products.ts:10:12:
+[37m      10 │   imports: [[32mRouterLink[37m, CommonModule, FormsModule, AdminSidebar],
+         ╵             [32m~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: All imports are unused[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/pages/product/product.ts:6:2:
+[37m      6 │   [32mimports[37m: [RouterOutlet],
+        ╵   [32m~~~~~~~[0m
+
+
+Component update sent to client(s).
