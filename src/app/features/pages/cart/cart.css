@@ -142,6 +142,11 @@
   color: var(--text-primary);
 }
 
+.qty-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
 .qty-value {
   width: 40px;
   text-align: center;

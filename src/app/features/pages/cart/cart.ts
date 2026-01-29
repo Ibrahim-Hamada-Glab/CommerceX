@@ -10,6 +10,8 @@ import { CommonModule } from '@angular/common';
   styleUrl: './cart.css',
 })
 export class Cart {
+  readonly MAX_QUANTITY = 10;
+
   cartItems = [
     {
       id: 1,
@@ -63,7 +65,7 @@ export class Cart {
   }
 
   increaseQty(item: any): void {
-    if (item.quantity < 10) {
+    if (item.quantity < this.MAX_QUANTITY) {
       item.quantity++;
     }
   }
