@@ -38,11 +38,21 @@
 
           <div class="col-quantity">
             <div class="quantity-selector">
-              <button class="qty-btn" (click)="decreaseQty(item)">
+              <button
+                class="qty-btn"
+                (click)="decreaseQty(item)"
+                [disabled]="item.quantity <= 1"
+                [attr.aria-label]="'Decrease quantity for ' + item.name"
+              >
                 <i class="fa-solid fa-minus"></i>
               </button>
               <span class="qty-value">{{ item.quantity }}</span>
-              <button class="qty-btn" (click)="increaseQty(item)">
+              <button
+                class="qty-btn"
+                (click)="increaseQty(item)"
+                [disabled]="item.quantity >= MAX_QUANTITY"
+                [attr.aria-label]="'Increase quantity for ' + item.name"
+              >
                 <i class="fa-solid fa-plus"></i>
               </button>
             </div>
