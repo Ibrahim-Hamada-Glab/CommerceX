@@ -323,6 +323,14 @@
     background: var(--gray-medium);
 }
 
+.qty-btn:disabled,
+.qty-btn[disabled] {
+    opacity: 0.5;
+    cursor: not-allowed;
+    background: var(--gray-light);
+    color: var(--text-secondary);
+}
+
 .qty-input {
     width: 60px;
     height: 40px;
