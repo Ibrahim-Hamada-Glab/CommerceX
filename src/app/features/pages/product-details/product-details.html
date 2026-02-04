@@ -82,9 +82,9 @@
           <div class="option-group">
             <label class="option-label">Quantity</label>
             <div class="quantity-selector">
-              <button class="qty-btn minus" (click)="decreaseQty()">−</button>
+              <button class="qty-btn minus" (click)="decreaseQty()" [disabled]="quantity <= 1" [class.opacity-50]="quantity <= 1" aria-label="Decrease quantity">−</button>
               <input type="number" class="qty-input" [(ngModel)]="quantity" min="1" max="10">
-              <button class="qty-btn plus" (click)="increaseQty()">+</button>
+              <button class="qty-btn plus" (click)="increaseQty()" [disabled]="quantity >= 10" [class.opacity-50]="quantity >= 10" aria-label="Increase quantity">+</button>
             </div>
           </div>
         </div>
